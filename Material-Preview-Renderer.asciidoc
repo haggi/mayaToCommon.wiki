@@ -1,3 +1,5 @@
 From Maya2016 on there is a new material preview renderer available in the hypershade. This material preview renderer is completly independent from the normal render process. For new implementations this is a good starting point because it not only is small and do only require a subset of all possible uses but it offers ways for implementing interactive rendering as well. In other words this is a nice testbed for rendertests.
 
+In most of the current implementations it is implemented as a independent renderer from the main renderer, this makes handling easier at the moment.
+
 The scene consists of a choosable IBL texture, three area lights and a geometry selectable from a popup menu.
