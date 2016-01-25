@@ -6,7 +6,7 @@ First the plugin (e.g. mayatolux.mll) is loaded by the user. Then the [plugin ma
 - shader nodes are registered including their override nodes
 - some globals are initialized
 - the swatches renderer is registered
-- for Maya2016 and up the new material preview rederer is registered
+- for Maya2016 and up the new [material preview renderer](https://github.com/haggi/mayaToAppleseed/blob/master/src/pluginmain.cpp#L110) is registered
 - the renderer is registered with the help of a [python script](https://github.com/haggi/mayaToAppleseed/blob/master/src/pluginmain.cpp#L91)
 
 Then the plugin is loaded and waits for user actions. Normally we have three default situations where the plugin starts to work if:
