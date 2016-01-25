@@ -9,7 +9,7 @@ First the plugin (e.g. mayatolux.mll) is loaded by the user. Then the plugin mai
 - for Maya2016 and up the new material preview rederer is registered
 - the renderer is registered with the help of a python script
 
-Then the plugin is loaded and waits for user actions. Normally we have three default situations where the plugin starts to work:
+Then the plugin is loaded and waits for user actions. Normally we have three default situations where the plugin starts to work if:
 
 - a shader swatch needs to be rendered
 - a Maya2016 and up material preview needs to be calculated
