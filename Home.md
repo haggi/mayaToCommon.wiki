@@ -5,7 +5,7 @@ First the plugin (e.g. mayatolux.mll) is loaded by the user. Then the [plugin ma
 - render nodes e.g. [luxGlobals](https://github.com/haggi/mayaToEmpty/blob/master/src/pluginMain.cpp#L42) are loaded 
 - shader nodes are registered including their override nodes
 - some globals are initialized
-- the swatches renderer is registered
+- the [swatches renderer](https://github.com/haggi/mayaToCommon/wiki/Swatch-Renderer) is registered
 - for Maya2016 and up the new [material preview renderer](https://github.com/haggi/mayaToAppleseed/blob/master/src/pluginmain.cpp#L110) is registered ([material preview page](https://github.com/haggi/mayaToCommon/wiki/Material-Preview-Renderer)).
 - the renderer is registered with the help of a [python script](https://github.com/haggi/mayaToAppleseed/blob/master/src/pluginmain.cpp#L91)
 
