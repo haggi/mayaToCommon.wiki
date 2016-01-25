@@ -1,8 +1,8 @@
 Overview of the rendering procedures in mayaToCommon and related plugins.
 
-First the plugin (e.g. mayatolux.mll) is loaded by the user. Then the plugin main procedure is executed:
+First the plugin (e.g. mayatolux.mll) is loaded by the user. Then the [plugin main procedure](https://github.com/haggi/mayaToEmpty/blob/master/src/pluginMain.cpp#L28) is executed:
 
-- render nodes e.g. luxGlobals are loaded
+- render nodes e.g. [luxGlobals](https://github.com/haggi/mayaToEmpty/blob/master/src/pluginMain.cpp#L42) are loaded 
 - shader nodes are registered including their override nodes
 - some globals are initialized
 - the swatches renderer is registered
