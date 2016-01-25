@@ -15,4 +15,4 @@ Then the plugin is loaded and waits for user actions. Normally we have three def
 - a Maya2016 and up material preview needs to be calculated
 - a [UI/IPR/batch rendering](https://github.com/haggi/mayaToCommon/wiki/UI-and-Batch-Rendering) is triggered
 
-Swtach and material preview are automatically called by maya itself, the UI/IPR etc process is triggered by a click on the buttons in the render windows. The procedures which will be called are defined in the renderer registration script.
+Swtach and material preview are automatically called by maya itself, the UI/IPR etc process is triggered by a click on the buttons in the render windows. The procedures which will be called are defined in the renderer registration [python script](https://github.com/haggi/mayaToCommon/blob/master/python/renderer/__init__.py#L352).
