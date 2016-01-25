@@ -1,0 +1,5 @@
+The maya swatch renderer is a small encapsulated renderer. It is called during shader editing or creation. There is a main method which will be called repeatedly until it returns true. Then the content of the swatch image struct is displayed in the UI. In theory this behaviour can be used to run the renderer in parallel and the the method returns false until it is done. Unfortunatly I didn't manage to find a smart solution without crashing maya. A problem here is the fact that if we have a hundred shaders, a hundred render processes are triggered if they run in parallel what is not really desireable. 
+
+My idea was to create a render queue which is filled by the swatch renderer. Then it renders one swatch after the other and return the result to the appropriate swatch renderer. But this did not yet work correctly. 
+
+So at the moment, the swatch is rendererd as soon as the swatch renderers eval method is called and blocks the UI until it is done. Even if this works, is can be annoying if we have a lot of shaders.
