@@ -1,4 +1,4 @@
-Overview of a renderer implementation: Look here.
+Overview of a renderer implementation: [Look here](https://github.com/haggi/mayaToCommon/wiki/Renderer-Implementation).
 
 Overview of the rendering procedures in mayaToCommon and related plugins:
 
